@@ -1,0 +1,25 @@
+{
+    "name": "Keith Foster",
+    "age": 47,
+    "address": {
+        "street": "Lori Mountain",
+        "city": "Andersonberg",
+        "state": "Colorado",
+        "zip": "84442"
+    },
+    "contact": {
+        "phone": "+1-315-609-6967x8749",
+        "servicePhone": "800613674"
+    },
+    "birthday": "1978-15-11",
+    "ip": "188.240.140.239",
+    "foo": "bar",
+    "profile": {
+        "about": "As account ground worry take. Appear so me rule two.\nParticipant treat however role.\nBuy water evening child also. Ever particular left cut.",
+        "bio": "Heart environment risk until necessary. About support mouth teach. Its now process create list current parent something.\nCold box because rise degree physical others. City store person rest prevent."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
