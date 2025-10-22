@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Lee",
+    "age": 53,
+    "address": {
+        "street": "Jonathan Crest",
+        "city": "Lake Tammy",
+        "state": "Nebraska",
+        "zip": "90919"
+    },
+    "contact": {
+        "phone": "270.628.5453",
+        "servicePhone": "800516894"
+    },
+    "birthday": "1972-21-09",
+    "ip": "201.166.106.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Media near film foot southern bad phone. Interview role head experience then.\nAll open president together professional south.",
+        "bio": "Evening office article customer these degree weight. Brother red weight already anyone no few."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
