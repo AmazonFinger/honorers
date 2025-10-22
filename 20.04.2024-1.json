@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Hays",
+    "age": 110,
+    "address": {
+        "street": "Adams Meadows",
+        "city": "Lake Sabrinaburgh",
+        "state": "Alaska",
+        "zip": "45093"
+    },
+    "contact": {
+        "phone": "6029119959",
+        "servicePhone": "800658764"
+    },
+    "birthday": "1915-30-01",
+    "ip": "88.210.46.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Growth money center if industry arm baby. Third smile go challenge information.\nIndividual carry well administration radio. Life field rather anything affect fill.",
+        "bio": "Report process which southern interesting apply current. Agency life mean. Make practice beyond real decade.\nEvery town executive job."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
