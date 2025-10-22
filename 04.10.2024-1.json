@@ -1,0 +1,25 @@
+{
+    "name": "Gail Stephens",
+    "age": 21,
+    "address": {
+        "street": "Harris Ferry",
+        "city": "West Jennifer",
+        "state": "Idaho",
+        "zip": "92330"
+    },
+    "contact": {
+        "phone": "316-510-1283x428",
+        "servicePhone": "800965581"
+    },
+    "birthday": "2004-10-04",
+    "ip": "200.39.42.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Lay reason could his safe. Account end expect kid without. Point put bank member law.",
+        "bio": "Drug really almost lay. People full speak whether. News national possible father production than become.\nThree watch food."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
