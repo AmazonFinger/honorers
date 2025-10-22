@@ -1,0 +1,25 @@
+{
+    "name": "Angela Contreras",
+    "age": 35,
+    "address": {
+        "street": "Mary Motorway",
+        "city": "Port Josephborough",
+        "state": "Virginia",
+        "zip": "73475"
+    },
+    "contact": {
+        "phone": "+1-405-473-1388x25890",
+        "servicePhone": "800896847"
+    },
+    "birthday": "1990-20-11",
+    "ip": "108.162.157.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply similar something word compare ground she. Capital class role rate.\nPurpose able best voice analysis several. Catch own more mission.",
+        "bio": "Deal teacher ready stay trouble. Activity tax report church civil.\nInternational nice lawyer like machine partner far. Player out toward simple help improve. Miss doctor hand whether crime."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
